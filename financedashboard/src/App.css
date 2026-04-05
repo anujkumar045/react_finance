@@ -1,0 +1,182 @@
+/* ===== Global ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== App Layout ===== */
+.app {
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(to right, #f1f5f9, #e2e8f0);
+  transition: all 0.3s ease;
+}
+
+.app.dark {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+/* ===== Heading ===== */
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* ===== Controls ===== */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.controls select,
+.controls button,
+.controls input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.controls button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+}
+
+.controls button:hover {
+  background: #2563eb;
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.app.dark .card {
+  background: #1e293b;
+}
+
+/* ===== Chart ===== */
+.chart {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.app.dark .chart {
+  background: #1e293b;
+}
+
+/* ===== Search ===== */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.app.dark table {
+  background: #1e293b;
+}
+
+td, th {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #e2e8f0;
+}
+
+.app.dark th {
+  background: #334155;
+}
+
+tr {
+  border-top: 1px solid #ddd;
+}
+
+.app.dark tr {
+  border-color: #475569;
+}
+
+tr:hover {
+  background: #f1f5f9;
+}
+
+.app.dark tr:hover {
+  background: #334155;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+/* ===== Add Button ===== */
+.add-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+}
+
+/* ===== Colors ===== */
+.green {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.red {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+}
